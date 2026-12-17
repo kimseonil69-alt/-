@@ -350,6 +350,128 @@
       font-weight: 700;
     }
 
+    /* 2028 Reform */
+    .reform-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .reform-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px;
+    }
+
+    .reform-num {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .reform-body {
+      min-width: 0;
+    }
+
+    .reform-body h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .reform-body ul {
+      list-style: none;
+      display: grid;
+      gap: 5px;
+    }
+
+    .reform-body li {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      position: relative;
+      padding-left: 12px;
+      line-height: 1.55;
+    }
+
+    .reform-body li::before {
+      content: "·";
+      position: absolute;
+      left: 2px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .strategy-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 18px 0 10px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .strategy-head h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .strategy-grid {
+      display: grid;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .strategy-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .strategy-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 13px;
+    }
+
+    .strategy-grade {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .strategy-card p {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .reform-num {
+        color: #0b1120;
+      }
+    }
+
     /* Timetable */
     .tt-list {
       display: grid;
@@ -660,8 +782,58 @@
 
     <section class="section">
       <div class="section-head">
+        <h2 class="section-title">2028학년도 대입 개편 · 과학 학습 전략</h2>
+        <span class="section-kicker">03 · 2028 REFORM</span>
+      </div>
+
+      <div class="reform-list">
+        <article class="reform-item">
+          <span class="reform-num">1</span>
+          <div class="reform-body">
+            <h3>수능 과학탐구 → '통합과학' 전면 개편</h3>
+            <ul>
+              <li>물·화·생·지 선택과목 폐지, 문·이과 구분 없이 모든 수험생이 통합과학·통합사회 공통 응시</li>
+              <li>고1 때 배우는 통합과학이 내신뿐 아니라 수능 직결 필수 과목으로 격상 (하반기 모의평가 9월 → 8월)</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="reform-item">
+          <span class="reform-num">2</span>
+          <div class="reform-body">
+            <h3>고교 내신 5등급제 · 논·서술형 확대</h3>
+            <ul>
+              <li>기존 9등급제 → 5등급제(1등급 상위 10%, 2등급 누적 34%) 개편 및 논·서술형 평가 확대</li>
+              <li>1등급 폭이 넓어진 만큼 이공계·의약학계 진학 시 물리·화학·생명과학·지구과학 심화과목 이수와 탄탄한 내신 등급이 중요해짐</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="strategy-head">
+        <span class="reform-num">3</span>
+        <h3>김선일 과학 학원만의 학년별 대비 전략</h3>
+      </div>
+      <div class="strategy-grid">
+        <article class="strategy-card">
+          <span class="strategy-grade">예비 고1</span>
+          <p>고1 내신 대비와 수능 통합형 뼈대를 함께 다지는 통합과학 개념 완벽 정리</p>
+        </article>
+        <article class="strategy-card">
+          <span class="strategy-grade">예비 고2</span>
+          <p>높아진 학습 역량 평가에 대비한 물·화·생·지 기초·심화 과목 내신 1등급 집중 관리</p>
+        </article>
+        <article class="strategy-card">
+          <span class="strategy-grade">예비 고3</span>
+          <p>고급 물·화·생·지 심화 과목과 수능 통합과학으로 내신과 수능 두 관문 완벽 케어</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
         <h2 class="section-title">예비반 모집 · 시간표 안내</h2>
-        <span class="section-kicker">03 · TIMETABLE</span>
+        <span class="section-kicker">04 · TIMETABLE</span>
       </div>
       <div class="tt-list">
         <article class="tt-card">
@@ -741,7 +913,7 @@
     <section class="section">
       <div class="section-head">
         <h2 class="section-title">오시는 길</h2>
-        <span class="section-kicker">04 · LOCATION</span>
+        <span class="section-kicker">05 · LOCATION</span>
       </div>
       <div class="address-box">
         <div class="address-main">부산 해운대구 좌동순환로 181 진성빌딩 9층</div>
@@ -764,7 +936,7 @@
     <section class="section">
       <div class="section-head">
         <h2 class="section-title">입학 및 수강 상담</h2>
-        <span class="section-kicker">05 · CONTACT</span>
+        <span class="section-kicker">06 · CONTACT</span>
       </div>
       <div class="contact-row">
         <div>
