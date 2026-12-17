@@ -152,7 +152,7 @@ def main():
 
     # 전화
     f_tel = ImageFont.truetype(FONT_MONO, int(23 * S))
-    d.text((L * S, 578 * S), "상담 010-9306-8997", font=f_tel,
+    d.text((L * S, 578 * S), "상담 0507-1408-9044", font=f_tel,
            fill=(150, 180, 202), anchor="lm")
 
     out = img.convert("RGB").resize((1200, 630), Image.LANCZOS)
