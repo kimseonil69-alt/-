@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimseonil69-alt.github.io/sitemap.xml
