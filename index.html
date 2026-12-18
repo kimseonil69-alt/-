@@ -10,6 +10,8 @@
   <meta name="author" content="김선일 과학 학원" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://kimseonil69-alt.github.io/-/" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="김선일 과학 학원" />
   <meta property="og:locale" content="ko_KR" />
@@ -132,6 +134,37 @@
       pointer-events: none;
     }
 
+    .hero-head {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .hero-logo {
+      flex-shrink: 0;
+      width: 92px;
+      height: 92px;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 2px solid rgba(251, 191, 36, 0.6);
+      background: #132a4d;
+      box-shadow: 0 10px 24px rgba(2, 8, 23, 0.45);
+    }
+
+    .hero-head-text {
+      min-width: 0;
+    }
+
+    .hero-head .hero-eyebrow {
+      margin-bottom: 8px;
+    }
+
+    .hero-head h1 {
+      margin-bottom: 0;
+    }
+
     .hero-eyebrow {
       display: inline-flex;
       align-items: center;
@@ -232,6 +265,17 @@
       }
       .hero {
         padding: 36px 34px 32px;
+      }
+      .hero-head {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 18px;
+      }
+      .hero-logo {
+        width: 112px;
+        height: 112px;
+        border-radius: 26px;
       }
       .section {
         padding: 24px;
@@ -684,8 +728,13 @@
         <ellipse cx="100" cy="100" rx="78" ry="30" stroke="currentColor" stroke-width="4" transform="rotate(-30 100 100)" />
         <ellipse cx="100" cy="100" rx="78" ry="30" stroke="currentColor" stroke-width="4" transform="rotate(90 100 100)" />
       </svg>
-      <div class="hero-eyebrow">부산 해운대구 좌동 · 중1~고3 과학 전문</div>
-      <h1>김선일 과학 학원</h1>
+      <div class="hero-head">
+        <img class="hero-logo" src="logo.png" alt="김선일 과학 학원 로고" width="112" height="112" />
+        <div class="hero-head-text">
+          <div class="hero-eyebrow">부산 해운대구 좌동 · 중1~고3 과학 전문</div>
+          <h1>김선일 과학 학원</h1>
+        </div>
+      </div>
       <p class="hero-sub">
         내신 대비부터 수능 과학탐구까지.<br />
         전교권 학생들이 모이는 과학 전문 학습 공간에서 확실한 성적 변화를 경험하세요.
