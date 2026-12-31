@@ -744,6 +744,176 @@
         color: #0b1120;
       }
     }
+
+    /* 2027 New Year Greeting */
+    .newyear {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(150deg, #0b1a36 0%, #10254a 48%, #16305e 100%);
+      border: 1px solid rgba(242, 193, 78, 0.5);
+      color: #eef3fb;
+    }
+
+    .newyear-glow {
+      position: absolute;
+      top: -120px;
+      right: -90px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 68%);
+      pointer-events: none;
+    }
+
+    .newyear-head {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .newyear-badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #f8d57e;
+      background: rgba(248, 213, 126, 0.12);
+      border: 1px solid rgba(248, 213, 126, 0.5);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .newyear-title {
+      font-family: 'Do Hyeon', 'Pretendard', 'Noto Sans KR', sans-serif;
+      font-size: clamp(24px, 5.2vw, 32px);
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: #fde9b0;
+      text-shadow: 0 2px 14px rgba(251, 191, 36, 0.22);
+    }
+
+    .newyear-layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      align-items: center;
+    }
+
+    @media (min-width: 720px) {
+      .newyear-layout {
+        grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+        gap: 26px;
+      }
+    }
+
+    .newyear-figure {
+      margin: 0 auto;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(248, 213, 126, 0.55);
+      box-shadow: 0 18px 40px rgba(2, 8, 23, 0.5);
+      background: #0b1a36;
+    }
+
+    @media (min-width: 720px) {
+      .newyear-figure {
+        margin: 0;
+        max-width: none;
+      }
+    }
+
+    .newyear-figure a {
+      display: block;
+      line-height: 0;
+    }
+
+    .newyear-figure a:focus-visible {
+      outline: 3px solid #f8d57e;
+      outline-offset: 2px;
+    }
+
+    .newyear-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: contain;
+      background: #0b1a36;
+    }
+
+    .newyear-body {
+      min-width: 0;
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: #dbe5f5;
+    }
+
+    .newyear-body p {
+      margin: 0 0 10px;
+    }
+
+    .newyear-lead {
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .newyear-prime {
+      margin: 12px 0;
+      padding: 12px 14px;
+      background: rgba(251, 191, 36, 0.09);
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      border-left: 3px solid #f2c14e;
+      border-radius: 12px;
+    }
+
+    .newyear-prime p {
+      margin: 0;
+    }
+
+    .newyear-prime strong {
+      color: #fde9b0;
+      font-weight: 700;
+    }
+
+    .newyear-cheer {
+      color: #fde9b0;
+      font-weight: 700;
+      font-size: 15.5px;
+    }
+
+    .newyear-foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed rgba(219, 229, 245, 0.25);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #b9c6dc;
+    }
+
+    .newyear-foot a {
+      color: #f8d57e;
+      font-weight: 700;
+      text-decoration: none;
+      font-family: 'JetBrains Mono', 'Pretendard', 'Noto Sans KR', sans-serif;
+    }
+
+    .newyear-foot a:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
@@ -773,6 +943,33 @@
         <span class="chip">자습실 완벽 구비</span>
       </div>
     </header>
+
+    <section class="section newyear" aria-labelledby="newyear-title">
+      <div class="newyear-glow" aria-hidden="true"></div>
+      <div class="newyear-head">
+        <span class="newyear-badge">2027 NEW YEAR</span>
+        <h2 class="newyear-title" id="newyear-title">2027년 새해 복 많이 받으세요</h2>
+      </div>
+      <div class="newyear-layout">
+        <figure class="newyear-figure">
+          <a href="newyear-2027-poster.png" target="_blank" rel="noopener" aria-label="2027년 새해 인사 포스터 크게 보기">
+            <img src="newyear-2027-poster.png" alt="2027 새해 복 많이 받으세요 — 김선일 과학 학원 새해 인사 포스터" width="1080" height="1350" />
+          </a>
+        </figure>
+        <div class="newyear-body">
+          <p class="newyear-lead">2027년 새해가 밝았습니다!</p>
+          <p>한 해 동안 김선일 과학 학원을 믿고 함께해 주신 학생들과 학부모님께 깊이 감사드립니다.</p>
+          <div class="newyear-prime">
+            <p>재미있는 숫자 이야기 하나 곁들이면요,<br />2027년은 307번째 소수(Prime)이고 순번인 307까지 소수인 특별한 <strong>‘슈퍼 소수’</strong>의 해랍니다.<br />한 분 한 분이 누구로도 나뉘지 않는, 스스로 빛나는 한 해가 되시길 바랍니다 ✨</p>
+          </div>
+          <p>올해도 탄탄한 기본기와 따뜻한 관심으로 아이들 곁을 지키겠습니다.<br /><strong class="newyear-cheer">새해 복 많이 받으세요!</strong></p>
+          <div class="newyear-foot">
+            <span>부산 해운대구 좌동순환로 181 진성빌딩 9층</span>
+            <span>상담 문의 <a href="tel:050714089044">0507-1408-9044</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="section">
       <div class="section-head">
